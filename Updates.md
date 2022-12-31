@@ -18,7 +18,7 @@ public class ClientInitializer implements ClientModInitializer {
     
     @Override
     public void onInitializeClient() {
-        // check if the mod loaded
+        // Check if the mod loaded
         if (FabricLoader.getInstance().isModLoaded("libu")) {
             try {
                 // Create an UpdateChecker with the mod name, Modrinth slang, and versionId
