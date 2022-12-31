@@ -1,9 +1,9 @@
 # LibuWeapon
 
 **LibuWeapon** has 3 sub-classes  
-- `LibuSword`
-- `LibuAxe`
-- `LibuThrowable`
+- [LibuSword](#libusword-and-libuaxe)
+- [LibuAxe](#libusword-and-libuaxe)
+- [LibuThrowable](#libuthrowable)
 
 ## LibuSword and LibuAxe
 The **LibuSword** and **`LibuAxe`** sub-classes have the same parameters and work the same way.
