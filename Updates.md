@@ -1,4 +1,3 @@
-# Updates
 In this page, you will learn how to automatically ask the player to update your mod using [Modrinth](https://modrinth.com).
 
 Here are the requirements:
@@ -8,7 +7,7 @@ Here are the requirements:
 
 Once these requirements are good, you can proceed to the next step.
 
-## Queue your mod update
+# Queue your mod update
 The following **only works client-side** and also **only works while booting up the game**.  
 That's what it would look like:
 
