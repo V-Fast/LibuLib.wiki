@@ -1,4 +1,6 @@
-Welcome to the LibuLib wiki  
-This is not a wiki about how to use the mod, this a wiki about **how to integrate LibuLib to your own mods**.
+**Welcome to the LibuLib wiki**
 
-If you still haven't imported LibuLib, [go back and read](https://github.com/lumaa-dev/LibuLib#libulib).
+This is not a wiki about how to use the mod, this a wiki about **how to integrate LibuLib to your own mods**.  
+The wiki uses **LibuLib v1.0.0**
+
+If you still haven't imported LibuLib, [go back and read this](https://github.com/lumaa-dev/LibuLib#import-libulib).
