@@ -52,6 +52,7 @@ public class AnotherRandomClass {
         LibuLibClient.displayUpdates();
     }
 }
+```
 
 Once this is done, you can trigger the method `LibuLibClient.displayUpdates()` and the following screen should appear.
 
