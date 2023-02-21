@@ -8,7 +8,7 @@ Here are the requirements:
 
 Once these requirements are good, you can proceed to the next step.
 
-# Queue your mod update
+## Queue your mod update
 The following **only works client-side**.  
 That's what it would look like:
 
