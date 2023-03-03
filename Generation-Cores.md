@@ -1,4 +1,4 @@
-# Generation Cores
+# General
 The `GenerationCore.java` is the main file to make custom generation. **MazeCore uses it**
 It has functions to simply hard tasks such as [`fillVariants()`](https://github.com/lumaa-dev/LibuLib/blob/master/src/main/java/com/lumaa/libu/generation/GenerationCore.java#L188) and much more.
 
